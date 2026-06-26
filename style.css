@@ -1,0 +1,160 @@
+:root {
+  --primary-color: #1d3557;
+  --secondary-color: #457b9d;
+  --background-color: #f1f5f9;
+  --white-color: #ffffff;
+  --text-color: #333333;
+
+  --heading-font: Georgia, serif;
+  --body-font: Arial, sans-serif;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+h1 {
+  font-family: var(--heading-font);
+  font-size: 2.5rem;
+  color: var(--primary-color);
+}
+
+h2 {
+  font-family: var(--heading-font);
+  font-size: 2rem;
+  color: var(--secondary-color);
+}
+
+h3 {
+  font-family: var(--heading-font);
+  font-size: 1.5rem;
+  color: var(--primary-color);
+}
+
+p,
+li,
+label,
+input,
+select,
+textarea {
+  font-size: 1rem;
+}
+
+header {
+  background-color: var(--primary-color);
+  padding: var(--space-2);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 var(--space-2);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--white-color);
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--background-color);
+}
+
+main {
+  width: 80%;
+  margin: auto;
+  padding: var(--space-3);
+}
+
+section {
+  background-color: var(--white-color);
+  padding: var(--space-3);
+  margin-bottom: var(--space-3);
+  border-radius: 8px;
+}
+
+article {
+  margin-top: var(--space-3);
+}
+
+img {
+  border-radius: 8px;
+  border: 2px solid var(--secondary-color);
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+a {
+  color: var(--secondary-color);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+form {
+  margin-top: var(--space-2);
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: var(--space-1);
+  margin-top: var(--space-1);
+  margin-bottom: var(--space-2);
+  border: 1px solid var(--secondary-color);
+  border-radius: 4px;
+  font-family: var(--body-font);
+}
+
+input[type="radio"] {
+  width: auto;
+}
+
+input[type="submit"] {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border: none;
+  cursor: pointer;
+  width: auto;
+  padding: var(--space-1) var(--space-2);
+}
+
+input[type="submit"]:hover {
+  background-color: var(--secondary-color);
+}
+
+footer {
+  text-align: center;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  padding: var(--space-2);
+  margin-top: var(--space-4);
+}
